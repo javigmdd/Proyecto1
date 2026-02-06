@@ -1,2 +1,6 @@
 primera linea del fichero
+<<<<<<< HEAD
 esto es la modificacion desde main
+=======
+esto es la modificacion desde la alternativa
+>>>>>>> alternativa
