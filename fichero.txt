@@ -1,1 +1,2 @@
 primera linea del fichero
+segunda linea del fichero
